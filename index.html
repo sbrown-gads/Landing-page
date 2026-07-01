@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Advate Copay Assistance | Hemophilia A Treatment Support | Ameripharma</title>
+  <meta name="description" content="Get copay assistance for Advate (antihemophilic factor recombinant). Ameripharma helps Hemophilia A patients reduce out-of-pocket costs for recombinant Factor VIII therapy." />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy:       #1A376C;
+      --blue:       #275CAB;
+      --light-blue: #E8F0FB;
+      --green:      #1E8A44;
+      --light-green:#E6F4EA;
+      --orange:     #E67E22;
+      --gray:       #5F6B7C;
+      --light-gray: #F4F6F8;
+      --white:      #FFFFFF;
+      --dark:       #1A1A2E;
+      --border:     #D8E2F0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--dark);
+      background: var(--white);
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    /* ── NAV ── */
+    nav {
+      background: var(--navy);
+      padding: 14px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .logo {
+      color: var(--white);
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+    .logo span { color: #7AAFE8; }
+    nav .phone {
+      color: #A8C4E8;
+      font-size: 14px;
+    }
+    nav .phone strong { color: var(--white); font-size: 16px; }
+
+    /* ── HERO ── */
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #1E4D8C 60%, #275CAB 100%);
+      padding: 60px 40px 56px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: -60px; right: -60px;
+      width: 320px; height: 320px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.04);
+    }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.12);
+      color: #A8C4E8;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      padding: 5px 16px;
+      border-radius: 20px;
+      border: 1px solid rgba(255,255,255,0.2);
+      margin-bottom: 20px;
+    }
+    .hero h1 {
+      color: var(--white);
+      font-size: 42px;
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 16px;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .hero h1 span { color: #7AAFE8; }
+    .hero p {
+      color: #C8D8EE;
+      font-size: 18px;
+      max-width: 580px;
+      margin: 0 auto 32px;
+    }
+    .hero-cta {
+      display: inline-block;
+      background: var(--green);
+      color: var(--white);
+      font-size: 17px;
+      font-weight: 700;
+      padding: 16px 40px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.2s;
+      box-shadow: 0 4px 16px rgba(30,138,68,0.35);
+    }
+    .hero-cta:hover { background: #177038; }
+    .hero-sub {
+      color: #8AAAD0;
+      font-size: 13px;
+      margin-top: 12px;
+    }
+
+    /* ── TRUST BAR ── */
+    .trust-bar {
+      background: var(--light-gray);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 40px;
+      display: flex;
+      justify-content: center;
+      gap: 48px;
+      flex-wrap: wrap;
+    }
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--gray);
+      font-weight: 500;
+    }
+    .trust-item .icon { font-size: 18px; }
+
+    /* ── CONTAINER ── */
+    .container {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    /* ── SECTION ── */
+    section { padding: 56px 0; }
+    section + section { border-top: 1px solid var(--border); }
+
+    .section-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-bottom: 8px;
+    }
+    .section-title {
+      font-size: 30px;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.2;
+      margin-bottom: 12px;
+    }
+    .section-desc {
+      font-size: 16px;
+      color: var(--gray);
+      max-width: 600px;
+      margin-bottom: 36px;
+    }
+
+    /* ── ABOUT ADVATE ── */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+    .about-card {
+      background: var(--light-blue);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px;
+    }
+    .about-card h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .about-card p { font-size: 14px; color: var(--gray); line-height: 1.65; }
+    .about-card ul { margin-top: 10px; padding-left: 18px; }
+    .about-card ul li { font-size: 14px; color: var(--gray); margin-bottom: 6px; }
+
+    /* ── HOW IT WORKS ── */
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      counter-reset: step;
+    }
+    .step {
+      text-align: center;
+      padding: 28px 20px;
+      border-radius: 12px;
+      background: var(--light-gray);
+      border: 1px solid var(--border);
+      position: relative;
+    }
+    .step-num {
+      width: 44px; height: 44px;
+      background: var(--navy);
+      color: var(--white);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 18px; font-weight: 800;
+      margin: 0 auto 16px;
+    }
+    .step h3 { font-size: 14px; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
+    .step p  { font-size: 13px; color: var(--gray); }
+
+    /* ── ELIGIBILITY ── */
+    .eligibility-box {
+      background: var(--light-green);
+      border: 1px solid #B7DFC6;
+      border-radius: 12px;
+      padding: 36px 40px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+    }
+    .elig-col h3 {
+      font-size: 16px; font-weight: 700;
+      color: var(--green); margin-bottom: 14px;
+      display: flex; align-items: center; gap: 8px;
+    }
+    .elig-col ul { padding-left: 0; list-style: none; }
+    .elig-col ul li {
+      font-size: 14px; color: var(--dark);
+      padding: 8px 0;
+      border-bottom: 1px solid #C8EAD3;
+      display: flex; align-items: flex-start; gap: 10px;
+    }
+    .elig-col ul li:last-child { border-bottom: none; }
+    .elig-col ul li::before { content: "✓"; color: var(--green); font-weight: 700; flex-shrink: 0; }
+
+    /* ── FORM ── */
+    .form-section {
+      background: var(--navy);
+      padding: 56px 0;
+    }
+    .form-wrapper {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 0 32px;
+      text-align: center;
+    }
+    .form-wrapper .section-label { color: #7AAFE8; }
+    .form-wrapper .section-title { color: var(--white); }
+    .form-wrapper .section-desc  { color: #A8C4E8; margin-left: auto; margin-right: auto; }
+
+    .form-card {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 36px 40px;
+      text-align: left;
+      margin-top: 32px;
+    }
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+    .form-group { display: flex; flex-direction: column; gap: 6px; }
+    .form-group.full { grid-column: 1 / -1; }
+    label {
+      font-size: 13px; font-weight: 600;
+      color: var(--navy);
+    }
+    input, select {
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      padding: 11px 14px;
+      font-size: 14px;
+      color: var(--dark);
+      background: var(--white);
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    input:focus, select:focus { border-color: var(--blue); }
+    .form-submit {
+      width: 100%;
+      background: var(--green);
+      color: var(--white);
+      font-size: 16px;
+      font-weight: 700;
+      padding: 15px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 8px;
+      transition: background 0.2s;
+    }
+    .form-submit:hover { background: #177038; }
+    .form-disclaimer {
+      font-size: 11px; color: var(--gray);
+      text-align: center; margin-top: 14px; line-height: 1.5;
+    }
+
+    /* ── FAQ ── */
+    .faq-list { max-width: 720px; }
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px 24px;
+      margin-bottom: 12px;
+      background: var(--white);
+    }
+    .faq-item h3 {
+      font-size: 15px; font-weight: 700;
+      color: var(--navy); margin-bottom: 8px;
+    }
+    .faq-item p { font-size: 14px; color: var(--gray); }
+
+    /* ── FOOTER ── */
+    footer {
+      background: #111827;
+      padding: 28px 40px;
+      text-align: center;
+      color: #6B7280;
+      font-size: 12px;
+      line-height: 1.8;
+    }
+    footer a { color: #9CA3AF; text-decoration: none; }
+
+    @media (max-width: 720px) {
+      .hero h1 { font-size: 28px; }
+      .about-grid, .steps, .eligibility-box, .form-row { grid-template-columns: 1fr; }
+      .trust-bar { gap: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">Ameri<span>pharma</span> <span style="font-weight:300;font-size:14px;color:#7AAFE8;">Specialty Care</span></div>
+  <div class="phone">Need help? Call us: <strong>(800) 555-0180</strong></div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-badge">Hemophilia A · Recombinant Factor VIII · Copay Assistance</div>
+  <h1>Reduce Your <span>Advate</span> Costs<br/>with Copay Assistance</h1>
+  <p>Ameripharma helps patients with Hemophilia A access Advate (antihemophilic factor recombinant) at a cost they can afford — regardless of insurance.</p>
+  <a href="#apply" class="hero-cta">Check Your Eligibility — It's Free</a>
+  <div class="hero-sub">No credit card required · Results in 24–48 hours · Confidential</div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-item"><span class="icon">🏥</span> Licensed Specialty Pharmacy</div>
+  <div class="trust-item"><span class="icon">🔒</span> HIPAA Compliant</div>
+  <div class="trust-item"><span class="icon">✅</span> Commercial & Medicare Plans</div>
+  <div class="trust-item"><span class="icon">💊</span> Advate Specialists on Staff</div>
+  <div class="trust-item"><span class="icon">⚡</span> 24–48hr Response Time</div>
+</div>
+
+<!-- ABOUT ADVATE -->
+<section>
+  <div class="container">
+    <div class="section-label">About the Medication</div>
+    <div class="section-title">What is Advate?</div>
+    <p class="section-desc">Advate is a recombinant antihemophilic factor (Factor VIII) used to prevent and control bleeding in adults and children with Hemophilia A. Understanding your medication is the first step to managing your costs.</p>
+
+    <div class="about-grid">
+      <div class="about-card">
+        <h3>💉 Drug Class & Mechanism</h3>
+        <p>Advate (octocog alfa) is a <strong>recombinant human Factor VIII</strong> — a protein that replaces the missing clotting factor in patients with Hemophilia A. It is manufactured without human plasma, reducing the risk of viral transmission.</p>
+        <ul>
+          <li>Antihemophilic factor recombinant</li>
+          <li>Indicated for Hemophilia A (congenital Factor VIII deficiency)</li>
+          <li>Available in multiple vial sizes (250 IU to 3,000+ IU)</li>
+          <li>Administered intravenously (IV infusion)</li>
+        </ul>
+      </div>
+      <div class="about-card">
+        <h3>💰 Why Advate Costs So Much</h3>
+        <p>Advate is one of the most expensive specialty medications available. Annual costs can exceed <strong>$100,000–$300,000</strong> depending on the patient's weight, bleed frequency, and whether they are on prophylaxis or on-demand therapy.</p>
+        <ul>
+          <li>Specialty biologic — complex manufacturing process</li>
+          <li>Limited competition in the recombinant Factor VIII market</li>
+          <li>Insurance copays can reach thousands per month</li>
+          <li>Many patients qualify for significant assistance</li>
+        </ul>
+      </div>
+      <div class="about-card">
+        <h3>🧬 Hemophilia A: The Condition</h3>
+        <p><strong>Hemophilia A</strong> is a rare inherited bleeding disorder caused by insufficient Factor VIII activity. Patients with severe Hemophilia A often require <strong>prophylactic Factor VIII infusions</strong> multiple times per week to prevent spontaneous joint and muscle bleeds.</p>
+        <ul>
+          <li>Affects approximately 1 in 5,000 male births</li>
+          <li>Recombinant Factor VIII is the standard of care</li>
+          <li>Advate is one of the leading recombinant FVIII products</li>
+        </ul>
+      </div>
+      <div class="about-card">
+        <h3>🤝 How Ameripharma Helps</h3>
+        <p>We are a <strong>specialty pharmacy focused on copay assistance programs</strong> for high-cost biologics including Advate and other recombinant Factor VIII therapies. We work directly with your insurer and prescriber to minimize what you pay out of pocket.</p>
+        <ul>
+          <li>Copay card enrollment support</li>
+          <li>Insurance benefits verification</li>
+          <li>Prior authorization navigation</li>
+          <li>Direct-dispense to your home or infusion site</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section style="background: var(--light-gray);">
+  <div class="container">
+    <div class="section-label">The Process</div>
+    <div class="section-title">How Our Copay Assistance Works</div>
+    <p class="section-desc">Getting started is simple. Our Hemophilia A specialists handle the paperwork so you can focus on your health.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h3>Apply Online</h3>
+        <p>Fill out our short form with your insurance info and Advate prescription details. Takes less than 3 minutes.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h3>Benefits Check</h3>
+        <p>We verify your insurance coverage and identify every available copay assistance program for Advate.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h3>We Handle It</h3>
+        <p>Our team contacts your prescriber, handles prior auth, and enrolls you in the right copay programs.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <h3>Receive Advate</h3>
+        <p>Your Advate is dispensed directly to your home or infusion center at the lowest possible cost.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ELIGIBILITY -->
+<section>
+  <div class="container">
+    <div class="section-label">Am I Eligible?</div>
+    <div class="section-title">Who Qualifies for Advate Copay Assistance</div>
+    <p class="section-desc">Most patients with a valid Advate prescription qualify for some level of assistance. Here's what we look for:</p>
+    <div class="eligibility-box">
+      <div class="elig-col">
+        <h3>✅ You Likely Qualify If...</h3>
+        <ul>
+          <li>You have a confirmed Hemophilia A diagnosis</li>
+          <li>You have an active Advate prescription</li>
+          <li>You have commercial insurance (any plan)</li>
+          <li>You are a Medicare Part B or Part D patient</li>
+          <li>You are a US resident in a licensed state</li>
+          <li>Your copay or out-of-pocket costs are a burden</li>
+        </ul>
+      </div>
+      <div class="elig-col">
+        <h3>📋 What You'll Need</h3>
+        <ul>
+          <li>Advate prescription (or current pharmacy info)</li>
+          <li>Insurance card (front and back)</li>
+          <li>Prescriber name, address, and NPI number</li>
+          <li>Date of Hemophilia A diagnosis</li>
+          <li>Current vial size and dosing frequency</li>
+          <li>Your preferred contact information</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FORM -->
+<section class="form-section" id="apply">
+  <div class="form-wrapper">
+    <div class="section-label">Get Started Today</div>
+    <div class="section-title">Apply for Advate Copay Assistance</div>
+    <p class="section-desc">Our Hemophilia A specialists will review your case and respond within 24–48 hours.</p>
+
+    <div class="form-card">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="fname">First Name *</label>
+          <input type="text" id="fname" placeholder="John" />
+        </div>
+        <div class="form-group">
+          <label for="lname">Last Name *</label>
+          <input type="text" id="lname" placeholder="Smith" />
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="phone">Phone Number *</label>
+          <input type="tel" id="phone" placeholder="(555) 000-0000" />
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="john@email.com" />
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="insurance">Insurance Type *</label>
+          <select id="insurance">
+            <option value="">Select insurance type...</option>
+            <option>Commercial / Private Insurance</option>
+            <option>Medicare Part B</option>
+            <option>Medicare Part D</option>
+            <option>Medicaid</option>
+            <option>Uninsured / Self-Pay</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="state">State of Residence *</label>
+          <select id="state">
+            <option value="">Select state...</option>
+            <option>California</option><option>Texas</option><option>Florida</option>
+            <option>New York</option><option>Illinois</option><option>Other</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group full">
+          <label for="medication">Medication & Dosage</label>
+          <select id="medication">
+            <option value="">Select Advate vial size...</option>
+            <option>Advate 250 IU</option>
+            <option>Advate 500 IU</option>
+            <option>Advate 1,000 IU</option>
+            <option>Advate 1,500 IU</option>
+            <option>Advate 2,000 IU</option>
+            <option>Advate 3,000+ IU</option>
+            <option>Not sure / Other</option>
+          </select>
+        </div>
+      </div>
+      <button class="form-submit">Check My Eligibility for Free →</button>
+      <p class="form-disclaimer">
+        By submitting this form you consent to being contacted by Ameripharma Specialty Care regarding your Advate copay assistance options.
+        Your information is protected under HIPAA and will never be sold or shared with third parties.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="container">
+    <div class="section-label">Common Questions</div>
+    <div class="section-title">Frequently Asked Questions</div>
+    <p class="section-desc">Everything you need to know about Advate copay assistance and recombinant Factor VIII programs.</p>
+    <div class="faq-list">
+      <div class="faq-item">
+        <h3>What is the difference between Advate and other recombinant Factor VIII products?</h3>
+        <p>Advate (octocog alfa) is a full-length recombinant Factor VIII manufactured by Takeda (formerly Shire/Baxter). It differs from other recombinant FVIII products like Adynovate, Eloctate, Jivi, and Esperoct in its half-life, manufacturing process, and dosing schedule. Ameripharma can help with copay assistance for all recombinant Factor VIII therapies.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Does Ameripharma help with Advate copay cards?</h3>
+        <p>Yes. We help patients enroll in manufacturer-sponsored copay card programs for Advate, which can significantly reduce out-of-pocket costs for commercially insured patients. We also identify and stack additional assistance programs when available.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Can I get Advate copay assistance if I have Medicare?</h3>
+        <p>Medicare patients may qualify for different types of assistance. While manufacturer copay cards typically do not apply to Medicare, there are other programs — including foundation grants and secondary coverage options — that may help reduce your Advate costs. Contact us to review your specific situation.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How long does Hemophilia A treatment with Advate typically continue?</h3>
+        <p>Hemophilia A is a lifelong condition, and most patients require ongoing recombinant Factor VIII therapy indefinitely. Prophylactic treatment with Advate is typically administered 2–3 times per week. Our assistance programs are set up for ongoing, recurring dispensing — not just one-time fills.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What if my insurance denies Advate coverage?</h3>
+        <p>Insurance denials for specialty medications like Advate are common. Ameripharma has a dedicated prior authorization and appeals team experienced with Hemophilia A claims. We help patients navigate denials and, in many cases, successfully overturn them.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p><strong style="color:#D1D5DB;">Ameripharma Specialty Care</strong> — Licensed Specialty Pharmacy</p>
+  <p>This page is intended for patients with Hemophilia A seeking copay assistance for Advate (antihemophilic factor recombinant, recombinant Factor VIII).</p>
+  <p style="margin-top:8px;">
+    <a href="#">Privacy Policy</a> &nbsp;·&nbsp;
+    <a href="#">Terms of Use</a> &nbsp;·&nbsp;
+    <a href="#">HIPAA Notice</a> &nbsp;·&nbsp;
+    <a href="#">Contact Us</a>
+  </p>
+  <p style="margin-top:8px;">© 2026 Ameripharma Specialty Care. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
